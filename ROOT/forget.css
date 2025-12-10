@@ -1,0 +1,100 @@
+body
+{
+    background-image:url('./Images/HK.jpg.webp');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin:0;
+}
+
+.container
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.Angela
+{
+    background-color: rgba(255, 255, 255, 0.68);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5vh;
+    padding: 2vh 2vw;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 40vw;
+    height: auto;
+    min-height: 40vh;
+}
+
+
+
+input[type="text"], input[type="password"], button, select
+{
+    width: 100%;
+    padding: 2vh;
+    margin: 1.5vh 0;
+    border: 1px solid rgb(255, 0, 0);
+    border-radius: 5px;
+    height: 6vh;
+    box-sizing: border-box;
+}
+
+input::placeholder
+{
+    color: #aaa;
+    opacity: 1;
+}
+
+button
+{
+    background-color: aqua;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    font-size: 2vh;
+    border-radius: 5vh;
+}
+
+button:hover
+{
+    background-color:aquamarine;
+    transform: scale(1.6);
+    box-shadow: 0 4px 15px rgba(135, 206, 250, 0.5);
+}
+
+#p1
+{
+    color: black;
+    font-size: 155%;
+    text-align: left;
+    font-family: 'Microsoft Sans Serif', sans-serif;
+    margin: auto;
+}
+
+.Beluga
+{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 1vh;
+}
+
+#p2, #p3
+{
+    color: #aaa;
+    font-family: 'Microsoft Sans Serif', sans-serif;
+    font-size: 65%;
+}
+
+#p4
+{
+    color: black;
+    text-align: left;
+    font-family: 'Microsoft Sans Serif', sans-serif;
+    margin: 2vh 0; 
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Sign Up
+        </title>
+        <link rel="stylesheet" type="text/css" href="sign.css">
+        <script src="sign.js"></script>
+    </head>
+    <body>
+        <form class="container">
+            <div class="Angela">
+                <br />
+
+                <p id="p1">
+                    Say Hello...
+                </p>
+    
+                <p id="p4">
+                    Sign Up to share your comment
+                </p>
+    
+                <input type="text" name="username" size="40" placeholder="Your Username or UserID">
+                <br>
+    
+                <input type="text" name="nickname" size="40" placeholder="Your Nickname">
+    
+                <br />
+                <input type="password" name="password_1" size="40" placeholder="Your Password">
+    
+                <br />
+                <input type="password" name="password_2" size="40" placeholder="Confirm Your Password">
+    
+                <p id="message"></p>
+    
+                <br />
+
+                <p id="p4">Gender:</p>
+
+                <div id="Gender">
+                    <label>
+                        <input type="radio" name="sex" value="1">Male
+                    </label>
+                    <label>
+                        <input type="radio" name="sex" value="2">Female
+                    </label>
+                    <label>
+                        <input type="radio" name="sex" value="3" checked>Others
+                    </label>
+                </div>
+
+                <p id="p4">
+                    Please select your question
+                </p>
+                <select name="question">
+                    <option value="1">What is your mother's last name?</option>
+                    <option value="2" selected="selected">Where are you from?</option>
+                    <option value="3">What is your father's full name?</option>
+                </select>
+                <br>
+                <input type="text" name="answer" size="40" placeholder="Your Answer">
+                <br />
+                <textarea name="description" rows="3" cols="40" placeholder="Your Description"></textarea>
+
+                <br />
+                <button type="button" id="SignUpAction">Submit</button>
+                <div class="Beluga">
+                    <a href="login.html" id="p2">< Back</a>
+
+                </div>
+            </div>
+        </form>
+    </body>
+</html>

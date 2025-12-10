@@ -1,0 +1,253 @@
+.container
+{
+    background-image:url("./Images/index.jpg.avif");
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.text
+{
+    position: absolute;
+    bottom: -100px;
+    font-size: 120px;
+    color: white;
+    animation: slideUp 2s forwards;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 20px;
+}
+
+@keyframes slideUp
+{
+    to
+    {
+        bottom: 30%;
+        transform: translateY(50%);
+    }
+}
+
+#p1
+{
+    position: absolute;
+    bottom: 10%;
+    font-size: 60px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+}
+
+#p2
+{
+    width: 100vw;
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:250; 
+    color: darkblue;
+    text-align: center;
+}
+
+#p2.animate
+{
+    transition: Moving 1s forwards;
+}
+
+@keyframes Moving
+{
+    0%
+    {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100%
+    {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.button_A
+{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.button_A .button
+{
+    flex: 1;
+    margin-left: 1.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #CCC;
+    background: none;
+    cursor:pointer;
+    background-color: azure;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+@keyframes change
+{
+    0%
+    {
+        transform: scale(1);
+        box-shadow: none;
+    }
+    50%
+    {
+        transform: scale(1.1);
+        background-color: aqua;
+    }
+    100%
+    {
+        transform: scale(1.2);
+        background-color: aquamarine;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.button_A .button:hover
+{
+    animation: change 0.2s forwards;
+}
+
+@keyframes ripple
+{
+    0%
+    {
+        width: 0;
+        height: 0;
+        opacity: 1;
+        transform: translateX(-50%), translateY(-50%);
+    }
+    100%
+    {
+        width: 100px;
+        height: 100px;
+        opacity: 0;
+        transform: translateX(0),translateY(0);
+        color:aquamarine;
+    }
+}
+
+.button_A .button:active::after
+{
+    animation: ripple 0.6s linear forwards;
+}
+
+.button_A .button:first-child
+{
+    margin-left: 0;
+}
+
+.Button_A_Image
+{
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.Button_A_Text
+{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.button_B
+{
+    background-color: azure;
+    border: 2px solid #CCC;
+    margin: 0 10%;
+    padding: 20px 0;
+    width: 80%;
+    justify-content: center;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+}
+
+.button_B .Button_B_Image
+{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px; 
+    margin-right: 5%;
+}
+
+.button_B .Button_B_Text
+{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    text-align: center;
+    margin-left: 10%;
+}
+
+@keyframes ButtonMoving
+{
+    0%
+    {
+        transform: scale(1);
+        box-shadow: none;
+    }
+    50%
+    {
+        transform: scale(1.1);
+        background-color: aqua;
+    }
+    100%
+    {
+        transform: scale(1.2);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        background-color: aquamarine;
+    }
+}
+
+.button_B:hover
+{
+    animation: ButtonMoving 0.2s forwards;
+
+}
+
+#p3
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+#p4
+{
+    background-color: gray;
+    color: white;
+}
+
+#p5
+{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    text-align: center;
+}
+
+#Image
+{
+    padding-left: 10%;
+    padding-right: 10%;
+    width: 80vw;
+}

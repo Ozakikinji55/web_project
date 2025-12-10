@@ -1,0 +1,71 @@
+.container
+{
+    background-image: url('../Images/Culture.jpg');
+    width: 100vw;
+    height:40vh;
+    background-size: cover;
+    background-position: center;
+}
+
+#p2
+{
+    width: 100vw;
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:250; 
+    color: darkblue;
+    text-align: center;
+}
+
+
+.column
+{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column; 
+    background-color: white;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 0;
+    padding: 0;
+}
+
+
+#p3
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+button
+{
+    background-color: orangered;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    font-size: 40px;
+    border-radius: 5vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: inline-block;
+    padding: 0 20px;
+    width: 60vw;
+    box-sizing: border-box;
+}
+
+button:hover
+{
+    background-color:red;
+    transform: scale(1.6);
+    box-shadow: 0 4px 15px orange;
+}
+
+#Image
+{
+    padding-left: 10%;
+    padding-right: 10%;
+    width: 60vw;
+}
